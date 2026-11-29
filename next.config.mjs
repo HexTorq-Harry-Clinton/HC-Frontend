@@ -8,7 +8,7 @@ const nextConfig = {
     unoptimized: true,
     qualities: [50, 75, 100],
     remotePatterns: [
-      { protocol: "https", hostname: "git-pipeline.metatronhost.in", pathname: "/**" },
+      { protocol: "http", hostname: "host.hextorq.tech", pathname: "/**" },
       { protocol: "https", hostname: "dev.dine360.ca", pathname: "/**" },
       { protocol: "https", hostname: "harryclinton.in", pathname: "/**" },
       { protocol: "https", hostname: "www.harryclinton.in", pathname: "/**" },
