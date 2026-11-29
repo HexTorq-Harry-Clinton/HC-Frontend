@@ -8,7 +8,7 @@ const nextConfig = {
     unoptimized: true,
     qualities: [50, 75, 100],
     remotePatterns: [
-      { protocol: "http", hostname: "host.hextorq.tech", pathname: "/**" },
+      { protocol: "https", hostname: "git-pipeline.metatronhost.in", pathname: "/**" },
       { protocol: "https", hostname: "dev.dine360.ca", pathname: "/**" },
       { protocol: "https", hostname: "harryclinton.in", pathname: "/**" },
       { protocol: "https", hostname: "www.harryclinton.in", pathname: "/**" },
@@ -17,22 +17,6 @@ const nextConfig = {
       // and the photos never appear.
       { protocol: "https", hostname: "images.unsplash.com", pathname: "/**" },
     ],
-  },
-  async rewrites() {
-    return [
-      {
-        source: "/harry-clinton/API/HARRY-CLINTON/:path*",
-        destination: "http://host.hextorq.tech/harry-clinton/API/HARRY-CLINTON/:path*",
-      },
-      {
-        source: "/harry-clinton/Uploads/:path*",
-        destination: "http://host.hextorq.tech/harry-clinton/Uploads/:path*",
-      },
-      {
-        source: "/Uploads/:path*",
-        destination: "http://host.hextorq.tech/harry-clinton/Uploads/:path*",
-      },
-    ];
   },
   async headers() {
     return [
@@ -57,10 +41,10 @@ const nextConfig = {
               "default-src 'self'; " +
               `script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com${isDevelopment ? " 'unsafe-eval'" : ""}; ` +
               "style-src 'self' 'unsafe-inline'; " +
-              "img-src 'self' https: http://host.hextorq.tech data: blob:; " +
-              "media-src 'self' https: http://host.hextorq.tech blob:; " +
+              "img-src 'self' https: data: blob:; " +
+              "media-src 'self' https: blob:; " +
               "font-src 'self' data:; " +
-              "connect-src 'self' http://host.hextorq.tech https://cloudflareinsights.com https://*.cloudflareinsights.com https://static.cloudflareinsights.com https:; " +
+              "connect-src 'self' https://cloudflareinsights.com https://*.cloudflareinsights.com https://static.cloudflareinsights.com https:; " +
               "object-src 'none'; " +
               "frame-ancestors 'none';",
           },
