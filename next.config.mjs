@@ -18,6 +18,18 @@ const nextConfig = {
       { protocol: "https", hostname: "images.unsplash.com", pathname: "/**" },
     ],
   },
+  async rewrites() {
+    return [
+      {
+        source: "/harry-clinton/API/HARRY-CLINTON/:path*",
+        destination: "http://host.hextorq.tech/harry-clinton/API/HARRY-CLINTON/:path*",
+      },
+      {
+        source: "/harry-clinton/Uploads/:path*",
+        destination: "http://host.hextorq.tech/harry-clinton/Uploads/:path*",
+      },
+    ];
+  },
   async headers() {
     return [
       {
