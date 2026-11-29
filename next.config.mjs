@@ -41,10 +41,10 @@ const nextConfig = {
               "default-src 'self'; " +
               `script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com${isDevelopment ? " 'unsafe-eval'" : ""}; ` +
               "style-src 'self' 'unsafe-inline'; " +
-              "img-src 'self' https: data: blob:; " +
-              "media-src 'self' https: blob:; " +
+              "img-src 'self' https: http://host.hextorq.tech data: blob:; " +
+              "media-src 'self' https: http://host.hextorq.tech blob:; " +
               "font-src 'self' data:; " +
-              "connect-src 'self' https://cloudflareinsights.com https://*.cloudflareinsights.com https://static.cloudflareinsights.com https:; " +
+              "connect-src 'self' http://host.hextorq.tech https://cloudflareinsights.com https://*.cloudflareinsights.com https://static.cloudflareinsights.com https:; " +
               "object-src 'none'; " +
               "frame-ancestors 'none';",
           },
