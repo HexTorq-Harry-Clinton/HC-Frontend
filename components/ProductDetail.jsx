@@ -395,7 +395,7 @@ export default function ProductDetail({ product }) {
               <div className="flex gap-1.5 overflow-x-auto pb-1">
                 {colorVariants.map((c) => {
                   const isSelected = (selectedColor || activeColorObj.name || "").toLowerCase() === c.name.toLowerCase();
-                  const thumb = c.images?.[0];
+                  const thumb = resolveUploadUrl(c.images?.[0]);
                   return (
                     <button
                       key={c.name}
@@ -625,7 +625,7 @@ export default function ProductDetail({ product }) {
                     {colorVariants.map((c) => {
                       const isSelected =
                         (selectedColor || activeColorObj.name || "").toLowerCase() === c.name.toLowerCase();
-                      const thumb = c.images?.[0];
+                       const thumb = resolveUploadUrl(c.images?.[0]);
                       return (
                         <button
                           key={c.name}
