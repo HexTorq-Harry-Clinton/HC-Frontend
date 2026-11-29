@@ -28,6 +28,10 @@ const nextConfig = {
         source: "/harry-clinton/Uploads/:path*",
         destination: "http://host.hextorq.tech/harry-clinton/Uploads/:path*",
       },
+      {
+        source: "/Uploads/:path*",
+        destination: "http://host.hextorq.tech/harry-clinton/Uploads/:path*",
+      },
     ];
   },
   async headers() {

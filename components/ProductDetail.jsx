@@ -73,10 +73,10 @@ export default function ProductDetail({ product }) {
   // Full gallery for the chosen colorway — rendered as a smooth-scroll stack
   const currentGallery =
     activeColorObj?.images?.length > 0
-      ? activeColorObj.images
+      ? activeColorObj.images.map(resolveUploadUrl)
       : product.gallery?.length > 0
-      ? product.gallery
-      : [product.image || PLACEHOLDER_IMAGE];
+      ? product.gallery.map(resolveUploadUrl)
+      : [resolveUploadUrl(product.image) || PLACEHOLDER_IMAGE];
 
   const mediaMetaFor = (src) => {
     const item = (product.media || []).find((media) => resolveUploadUrl(media.media_url) === src);
