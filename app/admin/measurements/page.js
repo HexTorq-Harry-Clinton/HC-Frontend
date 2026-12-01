@@ -3,7 +3,12 @@
 import { useEffect, useState } from "react";
 import { apiFetch, unwrap } from "@/lib/api";
 
-const GROUPS = [["Shirt", [["shirt_body_length", "Body Length"], ["shirt_shoulder", "Shoulder"], ["shirt_sleeve_length", "Sleeve Length"], ["shirt_arm_loose", "Arm Loose"], ["shirt_chest", "Chest"], ["shirt_waist", "Waist"], ["shirt_hip", "Hip"], ["shirt_collar", "Collar"], ["shirt_cuff", "Cuff"]]], ["Trouser", [["trouser_full_length", "Full Length"], ["trouser_inseam", "Inseam"], ["trouser_fly", "Fly"], ["trouser_u_round", "U Round"], ["trouser_waist", "Waist"], ["trouser_hip", "Hip"], ["trouser_thigh", "Thigh"], ["trouser_knee", "Knee"], ["trouser_bottom", "Bottom"]]]];
+const GROUPS = [
+  ["Shirt", [["shirt_body_length", "Body Length"], ["shirt_shoulder", "Shoulder"], ["shirt_sleeve_length", "Sleeve Length"], ["shirt_arm_loose", "Arm Loose"], ["shirt_chest", "Chest"], ["shirt_waist", "Waist"], ["shirt_hip", "Hip"], ["shirt_collar", "Collar"], ["shirt_cuff", "Cuff"]]],
+  ["Trouser", [["trouser_full_length", "Full Length"], ["trouser_inseam", "Inseam"], ["trouser_fly", "Fly"], ["trouser_u_round", "U Round"], ["trouser_waist", "Waist"], ["trouser_hip", "Hip"], ["trouser_thigh", "Thigh"], ["trouser_knee", "Knee"], ["trouser_bottom", "Bottom"]]],
+  ["Coat", [["coat_length", "Coat Length"], ["coat_shoulder", "Shoulder"], ["coat_sleeve_length", "Sleeve Length"], ["coat_chest", "Chest"], ["coat_waist", "Waist"], ["coat_hip", "Hip"], ["coat_bicep", "Bicep"], ["coat_cuff_opening", "Cuff Opening"], ["coat_across_back", "Across Back"]]],
+  ["Waistcoat", [["waistcoat_front_length", "Front Length"], ["waistcoat_back_length", "Back Length"], ["waistcoat_shoulder", "Shoulder"], ["waistcoat_chest", "Chest"], ["waistcoat_waist", "Waist"], ["waistcoat_hip", "Hip"], ["waistcoat_armhole", "Armhole"], ["waistcoat_neck_depth", "Neck Depth"], ["waistcoat_across_back", "Across Back"]]],
+];
 
 export default function AdminMeasurementsPage() {
   const [rows, setRows] = useState([]); const [selected, setSelected] = useState(null); const [message, setMessage] = useState("");
