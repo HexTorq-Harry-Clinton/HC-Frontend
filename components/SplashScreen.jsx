@@ -136,6 +136,16 @@ export default function SplashScreen() {
   return (
     <div
       className="fixed inset-0 z-[100] flex items-center justify-center overflow-hidden bg-black"
+      style={{
+        position: "fixed",
+        inset: 0,
+        zIndex: 2147483647,
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        overflow: "hidden",
+        background: "#000",
+      }}
       role="dialog"
       aria-label="Harry Clinton intro"
     >

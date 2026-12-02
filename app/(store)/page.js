@@ -28,22 +28,22 @@ export default function HomePage() {
   // Keep the server and first client render identical. Several homepage
   // sections use browser-only animation/media state; mounting them after the
   // hydration boundary prevents React from replacing the whole homepage.
-  if (!hydrated) return null;
-
   return (
     <>
       <SplashScreen />
-      <VideoImageSlider />
-      <OfferBar />
-      <FullWidthVideo />
-      <Spotlight />
-      <StyleByHC />
-      <CategoryShowcase />
-      <FeaturedProducts />
-      <CollectionsEditorial />
-      <AppointmentCTA />
-      <HomeTestimonials />
-      <HomeFaqs />
+      {hydrated && <>
+        <VideoImageSlider />
+        <OfferBar />
+        <FullWidthVideo />
+        <Spotlight />
+        <StyleByHC />
+        <CategoryShowcase />
+        <FeaturedProducts />
+        <CollectionsEditorial />
+        <AppointmentCTA />
+        <HomeTestimonials />
+        <HomeFaqs />
+      </>}
     </>
   );
 }
